@@ -1,0 +1,7 @@
+# Internal brand/business documents, kept local
+/res/
+
+.env*
+node_modules/
+.DS_Store
+Thumbs.db
